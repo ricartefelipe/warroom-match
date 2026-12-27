@@ -3,6 +3,16 @@
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Tags: `vX.Y.Z` (a tag
 `v0.1.0` é a primeira publicação).
 
+## [Unreleased]
+
+### Security
+
+- API: Spring Boot 4.0.9 -> 4.0.11, com Tomcat 11.0.30, Hibernate ORM 7.2.26.Final, Liquibase 5.0.5,
+  PostgreSQL JDBC 42.7.15 e Jackson 3.1.9. Corrige o GHSA-hjgg-fgrg-v37h (Tomcat, crítico) e os
+  demais avisos do Tomcat até a 11.0.29, o GHSA-m8xf-2cr7-77ph (jackson-databind, crítico), o
+  GHSA-v5mr-59hq-7mvm (hibernate-core), o GHSA-gwgq-2w5j-4vrf (liquibase-core) e os 14 avisos do
+  pgjdbc corrigidos na 42.7.15.
+
 ## [0.2.0] - 2026-10-30
 
 ### Added
